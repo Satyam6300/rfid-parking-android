@@ -14,3 +14,6 @@ Sign in with `admin` / `admin123`. Runs on Android 8.0 (API 26) and newer.
 - Settings: hourly rate, slot count, reset, sign out
 
 Web dashboard: https://github.com/Satyam6300/rfid-parking-dashboard
+
+## Screenshots
+<img src="docs/screenshots/slots.png" width="250"> <img src="docs/screenshots/reports.png" width="250">
